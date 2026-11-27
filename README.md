@@ -4,7 +4,7 @@ Proyecto integrador de la Unidad 3 (Programación Orientada a Objetos en JavaScr
 
 Es una tienda web de una sola página para Coquito Amarillo SAS (empresa ficticia). El cliente registra sus datos, agrega productos al carrito, cotiza el envío desde la bodega de Medellín, ve el total en COP, USD o EUR y paga con tarjeta, PSE, Nequi o Daviplata. Cada compra genera un recibo y se guarda en el historial del navegador.
 
-Sitio publicado: 
+Sitio publicado: https://bpadierna.github.io/entrega-final-coquito-amarillo/
 
 ## Cómo ejecutarlo
 
