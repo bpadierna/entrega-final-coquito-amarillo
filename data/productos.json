@@ -1,0 +1,58 @@
+[
+  {
+    "sku": "CAF-500",
+    "nombre": "Café de origen Antioquia 500 g",
+    "precio": 38000,
+    "stock": 40,
+    "descripcion": "Café tostado del suroeste antioqueño."
+  },
+  {
+    "sku": "CAF-250",
+    "nombre": "Café molido Huila 250 g",
+    "precio": 22000,
+    "stock": 30,
+    "descripcion": "Café molido para greca o prensa."
+  },
+  {
+    "sku": "ARQ-250",
+    "nombre": "Arequipe artesanal 250 g",
+    "precio": 14500,
+    "stock": 25,
+    "descripcion": "Arequipe hecho en paila."
+  },
+  {
+    "sku": "COQ-12",
+    "nombre": "Coquitos x12",
+    "precio": 18000,
+    "stock": 25,
+    "descripcion": "Galletas de coco horneadas."
+  },
+  {
+    "sku": "BOC-24",
+    "nombre": "Bocadillo veleño x24",
+    "precio": 16000,
+    "stock": 18,
+    "descripcion": "Bocadillo de guayaba en hoja de bijao."
+  },
+  {
+    "sku": "CHO-500",
+    "nombre": "Chocolate de mesa 500 g",
+    "precio": 12500,
+    "stock": 35,
+    "descripcion": "Chocolate con canela y clavo."
+  },
+  {
+    "sku": "PAN-1K",
+    "nombre": "Panela 1 kg",
+    "precio": 9800,
+    "stock": 50,
+    "descripcion": "Panela en bloque."
+  },
+  {
+    "sku": "KIT-REG",
+    "nombre": "Kit regalo Coquito Amarillo",
+    "precio": 89000,
+    "stock": 6,
+    "descripcion": "Café, arequipe, coquitos y bocadillo."
+  }
+]

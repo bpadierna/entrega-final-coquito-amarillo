@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Coquito Amarillo SAS - Tienda</title>
+  <link rel="stylesheet" href="css/estilos.css">
+  <script type="module" src="js/main.js"></script>
+</head>
+<body>
+  <header>
+    <h1>Coquito Amarillo SAS</h1>
+    <p>Productos típicos colombianos</p>
+  </header>
+
+  <main>
+    <p id="mensaje" class="mensaje" role="status" aria-live="polite" hidden></p>
+
+    <div class="columnas">
+      <div>
+        <section>
+          <h2>1. Datos del cliente</h2>
+          <p id="datos-cliente" hidden></p>
+          <form id="form-cliente" novalidate>
+            <label for="nombre">Nombre completo</label>
+            <input id="nombre" name="nombre" type="text" autocomplete="name">
+
+            <label for="correo">Correo electrónico</label>
+            <input id="correo" name="correo" type="email" autocomplete="email">
+
+            <label for="ciudad">Ciudad de entrega</label>
+            <select id="ciudad" name="ciudad">
+              <option value="">Selecciona una ciudad</option>
+            </select>
+            <button type="button" id="btn-ubicacion" class="secundario">Usar mi ubicación</button>
+
+            <details>
+              <summary>Aviso de privacidad</summary>
+              <p>
+                De acuerdo con la Ley 1581 de 2012, Coquito Amarillo SAS usará tu nombre, correo y
+                ubicación solo para procesar tu pedido. Puedes conocer, actualizar o eliminar tus datos
+                en cualquier momento. Los datos de la tarjeta no se guardan ni se envían.
+              </p>
+            </details>
+            <label class="check">
+              <input id="autorizacion" name="autorizacion" type="checkbox">
+              Autorizo el tratamiento de mis datos personales
+            </label>
+
+            <button type="submit">Guardar datos</button>
+          </form>
+        </section>
+
+        <section>
+          <h2>2. Productos</h2>
+          <div id="catalogo" class="catalogo">Cargando productos...</div>
+        </section>
+      </div>
+
+      <div>
+        <section>
+          <h2>3. Carrito</h2>
+          <table id="tabla-carrito">
+            <thead>
+              <tr><th>Producto</th><th>Cantidad</th><th>Subtotal</th><th></th></tr>
+            </thead>
+            <tbody id="carrito"></tbody>
+          </table>
+          <p id="carrito-vacio">El carrito está vacío.</p>
+        </section>
+
+        <section>
+          <h2>4. Envío y moneda</h2>
+          <button type="button" id="btn-cotizar" class="secundario">Cotizar envío</button>
+          <p id="info-envio"></p>
+
+          <label for="moneda">Moneda</label>
+          <select id="moneda">
+            <option value="COP">COP - Peso colombiano</option>
+            <option value="USD">USD - Dólar</option>
+            <option value="EUR">EUR - Euro</option>
+          </select>
+
+          <table class="resumen">
+            <tbody id="resumen"></tbody>
+          </table>
+          <p id="info-tasa" class="pequeno"></p>
+        </section>
+
+        <section>
+          <h2>5. Pago</h2>
+          <form id="form-pago" novalidate>
+            <label for="medio">Medio de pago</label>
+            <select id="medio"></select>
+            <div id="campos-pago"></div>
+            <button type="submit">Pagar</button>
+          </form>
+        </section>
+      </div>
+    </div>
+
+    <section id="seccion-recibo" hidden>
+      <h2>Recibo</h2>
+      <div id="recibo"></div>
+      <button type="button" id="btn-imprimir" class="secundario">Imprimir</button>
+    </section>
+
+    <section>
+      <h2>Historial de compras</h2>
+      <div id="historial"></div>
+      <button type="button" id="btn-borrar-historial" class="secundario">Borrar historial</button>
+    </section>
+  </main>
+
+  <footer>
+    <p>
+      Tasas de cambio: <a href="https://www.exchangerate-api.com">Rates By Exchange Rate API</a>.
+      Clima: <a href="https://open-meteo.com/">Weather data by Open-Meteo.com</a> (CC BY 4.0).
+    </p>
+    <p>Proyecto académico LPW01 - Fundación Universitaria María Cano. Empresa ficticia.</p>
+  </footer>
+</body>
+</html>
